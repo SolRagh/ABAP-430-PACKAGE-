@@ -1,0 +1,11 @@
+@EndUserText.label: 'Mitarbeiterabfrage'
+@MappingRole: true
+define role Z13_C_EMPLOYEEQUERYP {
+    grant
+        select
+            on
+                Z13_C_EMPLOYEEQUERYP
+                    where
+                        inheriting conditions from entity Z13_R_EmployeeA;
+                        
+}

@@ -1,0 +1,11 @@
+@EndUserText: {
+  label: 'Service-Definition für ZC_13DEPMENT'
+}
+@ObjectModel: {
+  leadingEntity: {
+    name: 'ZC_13DEPMENT'
+  }
+}
+define service ZUI_Z13DEPMENT_O4 provider contracts odata_v4_ui {
+  expose ZC_13DEPMENT;
+}

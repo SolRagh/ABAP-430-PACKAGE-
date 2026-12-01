@@ -1,0 +1,11 @@
+@EndUserText.label: ' Zugriffe auf die Postleitzahl'
+@MappingRole: true
+define role Z13CUSTOMERS_R {
+    grant 
+        select
+            on
+                Z13CUSTOMERS_R
+                    where
+                       (PostalCode) = aspect pfcg_auth( ZPLZ_AUTH, ZPLZ_FIELD,  ACTVT = '03');
+                        
+}

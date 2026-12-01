@@ -1,0 +1,50 @@
+managed implementation in class ZBP_R_13DEPMENT unique;
+strict ( 2 );
+with draft;
+extensible;
+define behavior for ZR_13DEPMENT alias Zr13depment
+persistent table Z13DEPMENT
+extensible
+draft table Z13DEPMENT_D
+etag master LocalLastChangedAt
+lock master total etag LastChangedAt
+authorization master( global )
+{
+  field ( mandatory : create )
+   ID;
+
+  field ( readonly )
+   CreatedBy,
+   CreatedAt,
+   LocalLastChangedBy,
+   LocalLastChangedAt,
+   LastChangedAt;
+
+  field ( readonly : update )
+   ID;
+
+
+  create;
+  update;
+  delete;
+
+  draft action Activate optimized;
+  draft action Discard;
+  draft action Edit;
+  draft action Resume;
+  draft determine action Prepare;
+
+  mapping for Z13DEPMENT corresponding extensible
+  {
+    ID = ID;
+    Description = DESCRIPTION;
+    HeadID = HEAD_ID;
+    AssistantID = ASSISTANT_ID;
+    CreatedBy = CREATED_BY;
+    CreatedAt = CREATED_AT;
+    LocalLastChangedBy = LOCAL_LAST_CHANGED_BY;
+    LocalLastChangedAt = LOCAL_LAST_CHANGED_AT;
+    LastChangedAt = LAST_CHANGED_AT;
+  }
+
+}

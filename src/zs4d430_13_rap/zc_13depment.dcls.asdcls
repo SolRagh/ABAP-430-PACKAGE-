@@ -1,0 +1,6 @@
+@EndUserText.label: 'ZC_13DEPMENT'
+@MappingRole: true
+define role ZC_13DEPMENT {
+  grant select on ZC_13DEPMENT
+  where INHERITING CONDITIONS FROM ENTITY ZR_13DEPMENT REPLACING { ROOT WITH _BaseEntity };
+}

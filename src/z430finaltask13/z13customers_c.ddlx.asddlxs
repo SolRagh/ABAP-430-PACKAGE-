@@ -1,0 +1,10 @@
+@Metadata.layer: #CUSTOMER
+annotate entity Z13CUSTOMERS_R
+    with 
+{
+ @EndUserText.label: 'Stadt'
+    City;
+    
+    
+    
+}
